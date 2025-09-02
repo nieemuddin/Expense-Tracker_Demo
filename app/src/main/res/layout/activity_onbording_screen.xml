@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#3F51B5">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Top Image -->
+        <ImageView
+            android:id="@+id/image"
+            android:layout_width="match_parent"
+            android:layout_height="450dp"
+            android:paddingTop="100dp"
+            android:src="@drawable/investment_image"
+            android:scaleType="fitCenter"
+            android:background="#3F51B5" />
+
+        <!-- White Rounded Bottom Container -->
+        <LinearLayout
+            android:weightSum="3"
+            android:id="@+id/bottom_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bottom_rounded_bg"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Title Text -->
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:lineSpacingExtra="6dp"
+                android:text="Your smart finance journey begins here!"
+                android:textAlignment="center"
+                android:textColor="#3F51B5"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_weight="1"
+                />
+
+            <!-- Subtitle -->
+            <TextView
+                android:id="@+id/subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Easily manage your money and achieve your financial goals."
+                android:textAlignment="center"
+                android:textColor="#8491DC"
+                android:textSize="18sp"
+                android:layout_weight="1"
+                />
+
+            <!-- Swipe Button -->
+            <LinearLayout
+                android:id="@+id/startButton"
+                android:layout_width="match_parent"
+                android:layout_height="66dp"
+                android:background="@drawable/button_bg"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:layout_weight="1"
+                >
+
+                <!-- Icon Circle -->
+                <ImageView
+                    android:id="@+id/arrow_image"
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:background="@drawable/circle_bg"
+                    android:padding="16dp"
+                    android:src="@drawable/double_arrow"
+                    app:tint="#7965F2" />
+
+                <!-- Button Text -->
+                <TextView
+                    android:id="@+id/text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="40dp"
+                    android:layout_weight="1"
+                    android:text="     Swipe to get started"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

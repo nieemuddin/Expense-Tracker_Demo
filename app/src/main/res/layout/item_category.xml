@@ -1,0 +1,30 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <ImageView
+        android:id="@+id/iconCategory"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:background="@drawable/bg_light_blue"
+        android:layout_marginBottom="4dp"
+        android:scaleType="centerInside"
+        android:padding="8dp"
+        android:contentDescription="Category Icon"/>
+
+    <TextView
+        android:id="@+id/textCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Category"
+        android:textSize="12sp"
+        android:textColor="#222222"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textAlignment="center"
+        android:fontFamily="sans-serif-medium"/>
+</LinearLayout>
